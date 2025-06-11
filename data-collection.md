@@ -8,3 +8,9 @@
 * passive less suitable for short-term surveillance, spatially limited regions or selected habitats
 * involvement of citizen science can play an increasingly important role in the future
 * citizen science cannot be the one-fits-all solution (rather it being a suitable supplement)
+
+# Data Collection and Quality Challenges for Deep Learning
+
+* 80-90% of machine learning development time is spent on data preparation
+* even the beste algorithms cannont perform well without good data
+* data quality has a major impact on model accuracy
